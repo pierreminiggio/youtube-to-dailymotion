@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0fe663462b552965d65adf99f6e0c9e7",
+    "content-hash": "678e24d1b11b8babc01eb7dee9a12293",
     "packages": [
         {
             "name": "athlon1600/php-curl-client",
@@ -1026,16 +1026,16 @@
         },
         {
             "name": "pierreminiggio/mp4-youtube-video-downloader",
-            "version": "4.0.1",
+            "version": "4.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pierreminiggio/php-mp4-youtube-video-downloader.git",
-                "reference": "714e42785ca3bbbbd64ecc771bdc1bf126794185"
+                "reference": "40742078c5e4e281a7c8009504109f31a9e5d371"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pierreminiggio/php-mp4-youtube-video-downloader/zipball/714e42785ca3bbbbd64ecc771bdc1bf126794185",
-                "reference": "714e42785ca3bbbbd64ecc771bdc1bf126794185",
+                "url": "https://api.github.com/repos/pierreminiggio/php-mp4-youtube-video-downloader/zipball/40742078c5e4e281a7c8009504109f31a9e5d371",
+                "reference": "40742078c5e4e281a7c8009504109f31a9e5d371",
                 "shasum": ""
             },
             "require": {
@@ -1047,6 +1047,9 @@
             "require-dev": {
                 "phpunit/phpunit": "^9.6 || ^10.0 || ^11.0"
             },
+            "bin": [
+                "bin/mp4-youtube-download"
+            ],
             "type": "library",
             "autoload": {
                 "psr-4": {
@@ -1063,9 +1066,9 @@
             "description": "Download MP4 YouTube videos using multiple fallback sources",
             "support": {
                 "issues": "https://github.com/pierreminiggio/php-mp4-youtube-video-downloader/issues",
-                "source": "https://github.com/pierreminiggio/php-mp4-youtube-video-downloader/tree/4.0.1"
+                "source": "https://github.com/pierreminiggio/php-mp4-youtube-video-downloader/tree/4.1.0"
             },
-            "time": "2026-12-08T21:12:00+00:00"
+            "time": "2026-12-08T21:18:55+00:00"
         },
         {
             "name": "psr/clock",
