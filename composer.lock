@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "025c893b5e94c4776054fb4cc3744a65",
+    "content-hash": "92845441240a7f131d47d97f703b732d",
     "packages": [
         {
             "name": "athlon1600/php-curl-client",
@@ -1026,16 +1026,16 @@
         },
         {
             "name": "pierreminiggio/mp4-youtube-video-downloader",
-            "version": "4.1.1",
+            "version": "4.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pierreminiggio/php-mp4-youtube-video-downloader.git",
-                "reference": "ddf97f39f92143133d0583242ce5db408a3adc2e"
+                "reference": "95dc9c14002a0ff20f6c1e69bd734344b2fba333"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pierreminiggio/php-mp4-youtube-video-downloader/zipball/ddf97f39f92143133d0583242ce5db408a3adc2e",
-                "reference": "ddf97f39f92143133d0583242ce5db408a3adc2e",
+                "url": "https://api.github.com/repos/pierreminiggio/php-mp4-youtube-video-downloader/zipball/95dc9c14002a0ff20f6c1e69bd734344b2fba333",
+                "reference": "95dc9c14002a0ff20f6c1e69bd734344b2fba333",
                 "shasum": ""
             },
             "require": {
@@ -1066,9 +1066,9 @@
             "description": "Download MP4 YouTube videos using multiple fallback sources",
             "support": {
                 "issues": "https://github.com/pierreminiggio/php-mp4-youtube-video-downloader/issues",
-                "source": "https://github.com/pierreminiggio/php-mp4-youtube-video-downloader/tree/4.1.1"
+                "source": "https://github.com/pierreminiggio/php-mp4-youtube-video-downloader/tree/4.2.0"
             },
-            "time": "2026-12-09T01:03:48+00:00"
+            "time": "2026-12-09T01:24:19+00:00"
         },
         {
             "name": "psr/clock",
