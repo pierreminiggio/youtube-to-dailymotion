@@ -46,19 +46,23 @@ class App
         if (! $yt1dApiRepo) {
             throw new Exception('Unset yt1dApiRepo config error');
         }
+
+        $cookiesPath = __DIR__ . DIRECTORY_SEPARATOR . '..' . DIRECTORY_SEPARATOR . 'youtube-cookies.txt';
+        $sourceOptions = file_exists($cookiesPath) ? [
+            'yt-dlp' => [
+                'binary'      => '/usr/local/bin/yt-dlp',
+                'js-runtimes' => 'deno:/usr/local/bin/deno',   // needed under cron
+                'cookies'     => $cookiesPath, // optional, see below
+                'max-height'  => 1080,
+            ],
+        ] : [];
         
         $youtubeVideoDownloader = new Downloader(new Repository(
             $githubActionToken,
             $yt1dApiOwner,
             $yt1dApiRepo
-        ), null, null, [
-            'yt-dlp' => [
-                'binary'      => '/usr/local/bin/yt-dlp',
-                'js-runtimes' => 'deno:/usr/local/bin/deno',   // needed under cron
-                'cookies'     => __DIR__ . DIRECTORY_SEPARATOR . '..' . DIRECTORY_SEPARATOR . 'youtube-cookies.txt', // optional, see below
-                'max-height'  => 1080,
-            ],
-        ]);
+        ), null, null, $sourceOptions);
+
         $dmVideoFetcher = new LatestDailymotionVideoFetcher();
         $dailymotionMaxDescriptionLength = 3000;
 
